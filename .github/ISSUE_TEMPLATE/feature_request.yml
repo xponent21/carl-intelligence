@@ -1,0 +1,41 @@
+name: Feature request
+description: Suggest an improvement to CARL Intelligence
+labels: ["feature request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping shape CARL Intelligence. Please do not include account details, API keys or client data in this public issue.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem are you trying to solve?
+      description: Describe the situation and what you cannot do today.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like CARL Intelligence to do?
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area of the product
+      options:
+        - Dashboard
+        - Prompts
+        - Competitors
+        - Cited domains
+        - AI Readiness
+        - Reports and exports
+        - Workspaces and teammates
+        - Billing and plans
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else we should know?
